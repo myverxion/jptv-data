@@ -28,18 +28,6 @@
  ],
  "channels": [
   {
-   "id": 59,
-   "name": "Fuji TV 🟢",
-   "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/fuji-tv.png",
-   "stream_url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
-   "stream_type": "hls",
-   "category_id": 1,
-   "country": "Japan",
-   "description": "Fuji TV live from Odaiba, Tokyo. Catch prime-time dramas, laugh-out-loud variety, music specials and the lively morning show Mezamashi TV on the FNN/FNS flagship.\n\nお台場から届くフジテレビをライブで。ゴールデンタイムのドラマ、笑えるバラエティ、音楽特番、朝の「めざましテレビ」まで楽しめるFNN・FNS系列のキー局。",
-   "live": true,
-   "featured": false
-  },
-  {
    "id": 60,
    "name": "GSTV 🟢",
    "logo": "https://placehold.co/400x400/b8860b/ffffff/png?text=GSTV",
@@ -48,18 +36,6 @@
    "category_id": 3,
    "country": "Japan",
    "description": "GSTV, Japan's jewellery shopping channel. Watch rings, necklaces, gemstones and gold pieces presented live with close-up detail, day and night.\n\nGSTV。指輪やネックレス、天然石、ゴールドジュエリーを細部までじっくり見せる、昼夜を問わない宝飾ショッピング専門チャンネル。",
-   "live": true,
-   "featured": false
-  },
-  {
-   "id": 61,
-   "name": "Nippon TV 🟢",
-   "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/ntv.png",
-   "stream_url": "https://ntv5.mov3.co/hls/ntv.m3u8",
-   "stream_type": "hls",
-   "category_id": 1,
-   "country": "Japan",
-   "description": "Nippon TV live: the NNN key station behind popular variety hours, weekend dramas, anime, breaking news and major sports broadcasts.\n\n日本テレビをライブで。人気バラエティ、週末ドラマ、アニメ、速報ニュース、大型スポーツ中継を届けるNNN系列のキー局。",
    "live": true,
    "featured": false
   },
